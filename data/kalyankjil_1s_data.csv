@@ -1,0 +1,95 @@
+🟢 Stage 1: Basics of Programming (If not yet confident)
+Language: Learn Kotlin, the official language for Android.
+
+Focus on: Variables, functions, classes, null safety, collections, coroutines.
+
+Resource: Kotlin Lang Docs
+
+🟠 Stage 2: Android Fundamentals
+Set up Android Studio
+
+Understand Android Project Structure
+
+MainActivity, AndroidManifest.xml, res, Gradle, etc.
+
+Jetpack Compose Basics
+
+Composables, @Composable, recomposition
+
+Layouts: Column, Row, Box, etc.
+
+State management: remember, mutableStateOf
+
+🔵 Stage 3: UI & Navigation
+Theming & Styling
+
+Material3, MaterialTheme, typography, color, shapes
+
+Navigation Component (Compose)
+
+Single-activity architecture
+
+Passing data between screens
+
+Lists & LazyColumn
+
+Scrollable lists, item clicks, keys
+
+🟣 Stage 4: Data & Architecture
+MVVM Architecture
+
+ViewModel, LiveData vs StateFlow
+
+Data Persistence
+
+Room database
+
+Preferences DataStore
+
+Repository Pattern
+
+Dependency Injection
+
+Hilt (Dagger for Android)
+
+🟤 Stage 5: Networking
+Retrofit + Kotlin Coroutines
+
+Handling API responses
+
+Loading, Success, Error states
+
+Sealed Classes & UI State Management
+
+🔶 Stage 6: Advanced Topics
+Background Tasks
+
+WorkManager, AlarmManager
+
+Animations (Compose)
+
+animate*AsState, LaunchedEffect, transitions
+
+Testing
+
+Unit testing, UI testing with Compose
+
+⚫ Stage 7: Production-Ready Skills
+App Architecture Clean-Up
+
+Modularization
+
+Clean Architecture layers: domain, data, presentation
+
+Crashlytics, Analytics
+
+Play Store Deployment
+
+🧪 Optional (But Good to Know)**
+Firebase: Auth, Firestore, Cloud Messaging
+
+Paging 3 for infinite scroll
+
+Jetpack WorkManager for background tasks
+
+Compose Multiplatform (if you want to go cross-platform)
